@@ -1,0 +1,17 @@
+NGUON TIENG, NHAC, CHU, HINH (Vuon Men Lam)
+
+NHẠC (CC0, opengameart.org)
+- n1.mp3: A Sailor's Chant, https://opengameart.org/content/a-sailors-chant
+- n2.mp3: Down The River (Loyalty Freak Music / Komiku), https://opengameart.org/content/down-the-river
+- n3.mp3: Medieval: King's Feast, RandomMind, https://opengameart.org/content/medieval-kings-feast
+
+TIẾNG (CC0)
+- Impact Sounds, RPG Audio (Kenney, kenney.nl)
+- 100 CC0 metal and wood SFX (rubberduck), Forest Ambience, Wind Whoosh Loop (opengameart.org)
+- Freesound CC0: 826025 mưa mái hiên (newlocknew), 447540 dế và ếch đêm (felix.blume), 342932 nước (ryansitz), 456803 và 316920 gà cục tác (Breviceps, Rudmer_Rotteveel)
+Cắt chỉnh trong cong-cu\tieng.py. Tiếng lửa lò ghép từ tiếng gỗ nứt thật.
+
+CHỮ: National Park (SIL OFL), giấy phép ở src\chu\OFL.txt
+MÃ NGUỒN: three.js r187 (MIT)
+NHÀ, TƯỢNG: tranh vẽ bằng FLUX.2 klein trên máy, dựng 3D bằng Hunyuan3D (Tencent), sửa bằng Blender.
+Hunyuan3D: không áp dụng cho EU, Anh, Hàn Quốc; dưới 1 triệu người dùng/tháng. Khi phát hành kèm LICENSE và NOTICE. Đọc lại giấy phép trước khi bán.
