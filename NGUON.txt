@@ -4,6 +4,11 @@ NHẠC (CC0, opengameart.org)
 - n1.mp3: A Sailor's Chant, https://opengameart.org/content/a-sailors-chant
 - n2.mp3: Down The River (Loyalty Freak Music / Komiku), https://opengameart.org/content/down-the-river
 - n3.mp3: Medieval: King's Feast, RandomMind, https://opengameart.org/content/medieval-kings-feast
+- n4.mp3: Town Theme RPG, cynicmusic, https://opengameart.org/content/town-theme-rpg
+- n5.mp3: The Field Of Dreams, pauliuw, https://opengameart.org/content/the-field-of-dreams
+- n6.mp3: A New Town (RPG Theme), https://opengameart.org/content/a-new-town-rpg-theme
+- n7.mp3: Minimalistic Flute & Strings Tune, https://opengameart.org/content/minimalistic-flute-strings-tune
+- n8.mp3: Up in the Sky, Memoraphile (trang cho chọn CC0 / CC-BY / OGA-BY, dùng theo CC0), https://opengameart.org/content/up-in-the-sky
 
 TIẾNG (CC0)
 - Impact Sounds, RPG Audio (Kenney, kenney.nl)
